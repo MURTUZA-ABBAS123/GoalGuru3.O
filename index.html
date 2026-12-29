@@ -298,4 +298,557 @@
     }
 
     .stat-label {
-      font-size:
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      margin-top: 0.25rem;
+    }
+
+    section {
+      padding: 4.5rem 0;
+    }
+
+    .section-header {
+      margin-bottom: 2.25rem;
+    }
+
+    .section-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+      letter-spacing: -0.5px;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.85rem;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-3px);
+    }
+
+    .card-icon {
+      font-size: 1.7rem;
+      margin-bottom: 0.95rem;
+      display: inline-block;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .shorts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.5rem;
+      justify-items: center;
+    }
+
+    .short-card {
+      width: 100%;
+      max-width: 340px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .short-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(239, 68, 68, 0.45);
+    }
+
+    .short-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      background: #000;
+    }
+
+    .short-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .short-footer {
+      padding: 0.95rem 1.15rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+    }
+
+    .short-footer span {
+      color: var(--accent-2);
+      font-weight: 600;
+    }
+
+    .short-footer a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .short-footer a:hover {
+      color: var(--accent);
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 2.5rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .email-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.75rem;
+    }
+
+    .direct-email {
+      padding: 0.55rem 1.1rem;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 999px;
+      color: var(--accent-2);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .copy-btn {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.52rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 0.45rem;
+    }
+
+    input, textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    input:focus, textarea:focus {
+      border-color: var(--accent-2);
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #18181b;
+      color: var(--text);
+      border: 1px solid var(--success);
+      padding: 0.85rem 1.25rem;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .back-top {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 150;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .back-top:hover {
+      background: var(--surface-hover);
+      transform: translateY(-2px);
+    }
+
+    .back-top.visible {
+      display: flex;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.75rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 2rem;
+    }
+
+    footer a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .quote-footer {
+      color: var(--text);
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      font-size: 0.95rem;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 720px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(9, 9, 11, 0.96);
+        backdrop-filter: blur(18px);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        padding: 1.25rem 1.5rem;
+        gap: 1rem;
+        display: none;
+      }
+
+      nav.open {
+        display: flex;
+      }
+
+      .contact-box {
+        padding: 1.5rem;
+      }
+
+      .hero {
+        padding: 4.25rem 0 2.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand"><span class="brand-dot"></span> Goal<span>Guru</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <nav id="navMenu">
+        <a href="#mission">Mission</a>
+        <a href="#shorts">Shorts</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.youtube.com/@Inspire-to-learn?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn-nav">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero reveal active">
+      <div class="handle-badge">▶ YouTube • @Inspire-to-learn • Joined Apr 2025</div>
+      <h1>Your Daily Dose of<br><span>Student Motivation & Success</span></h1>
+      <div class="tagline">Always be positive and keep doing 😉👍😇</div>
+      <p>Inspiring students to learn smarter, build unshakeable confidence, and stay focused on achieving bigger dreams—one step at a time.</p>
+      <div class="hero-actions">
+        <a href="https://www.youtube.com/@Inspire-to-learn?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          ▶ Subscribe on YouTube
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          📩 Business & Collabs
+        </a>
+      </div>
+
+      <div class="stats-bar">
+        <div class="stat-card">
+          <div class="stat-number">53,338+</div>
+          <div class="stat-label">Total Views</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">83</div>
+          <div class="stat-label">Subscribers</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">44</div>
+          <div class="stat-label">Videos Uploaded</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission" class="reveal">
+      <div class="section-header">
+        <h2 class="section-title">What You'll Find on GoalGuru</h2>
+        <p class="section-subtitle">Our mission is simple: inspire students, build confidence, and help every learner succeed.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">🎯</div>
+          <h3>Daily Motivation</h3>
+          <p>Short, powerful reminders every day to stay focused, overcome self-doubt, and keep pushing toward your goals.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📚</div>
+          <h3>Smart Study Tips</h3>
+          <p>Practical learning strategies to study smarter, manage time better, and improve your academic performance.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🚀</div>
+          <h3>Student Success</h3>
+          <p>Empowering students to build winning habits, dream big, and turn consistent hard work into real results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="shorts" class="reveal">
+      <div class="section-header">
+        <h2 class="section-title">Featured YouTube Shorts</h2>
+        <p class="section-subtitle">Watch our top motivational Shorts directly below—turn on the bell icon on YouTube so you never miss a post.</p>
+      </div>
+      <div class="shorts-grid">
+        <div class="short-card">
+          <div class="short-frame">
+            <iframe
+              src="https://www.youtube.com/embed/hXS9BN-9YBs"
+              title="GoalGuru Short 1"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="short-footer">
+            <span>GoalGuru Short</span>
+            <a href="https://youtube.com/shorts/hXS9BN-9YBs" target="_blank" rel="noopener noreferrer">Open on YouTube →</a>
+          </div>
+        </div>
+
+        <div class="short-card">
+          <div class="short-frame">
+            <iframe
+              src="https://www.youtube.com/embed/txxRLNranIY"
+              title="GoalGuru Short 2"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="short-footer">
+            <span>GoalGuru Short</span>
+            <a href="https://youtube.com/shorts/txxRLNranIY" target="_blank" rel="noopener noreferrer">Open on YouTube →</a>
+          </div>
+        </div>
+
+        <div class="short-card">
+          <div class="short-frame">
+            <iframe
+              src="https://www.youtube.com/embed/9EkF7mrDBCY"
+              title="GoalGuru Short 3"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="short-footer">
+            <span>GoalGuru Short</span>
+            <a href="https://youtube.com/shorts/9EkF7mrDBCY" target="_blank" rel="noopener noreferrer">Open on YouTube →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <div class="contact-box">
+        <div style="text-align: center;">
+          <h2 class="section-title">Business & Collaboration</h2>
+          <p class="section-subtitle" style="margin-bottom: 1rem;">
+            Have a question, feedback, or collaboration idea? Reach out directly.
+          </p>
+          <div class="email-bar">
+            <a href="mailto:abbasmurtuza3011@gmail.com" class="direct-email">
+              ✉ abbasmurtuza3011@gmail.com
+            </a>
+            <button type="button" class="copy-btn" id="copyEmailBtn">Copy Email</button>
+          </div>
+        </div>
+
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message or collaboration idea..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="quote-footer">Dream Big. Stay Focused. Work Hard. Success Will Follow. 🚀</p>
+      <p>© 2026 <strong>GoalGuru</strong> (<a href="https://www.youtube.com/@Inspire-to-learn" target="_blank" rel="noopener noreferrer">@Inspire-to-learn</a>) • All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script>
+    const toast = document.getElementById('toast');
+    const showToast = (msg) => {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3000);
+    };
+
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('open');
+      menuToggle.textContent = navMenu.classList.contains('open') ? '✕' : '☰';
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('open');
+        menuToggle.textContent = '☰';
+      });
+    });
+
+    document.getElementById('copyEmailBtn').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('abbasmurtuza3011@gmail.com');
+        showToast('✅ Email copied to clipboard!');
+      } catch {
+        showToast('Copy manually: abbasmurtuza3011@gmail.com');
+      }
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const subject = encodeURIComponent(`GoalGuru Inquiry from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+      window.location.href = `mailto:abbasmurtuza3011@gmail.com?subject=${subject}&body=${body}`;
+      showToast('📧 Opening your email app...');
+      e.target.reset();
+    });
+
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => observer.observe(el));
+
+    const backTop = document.getElementById('backTop');
+    window.addEventListener('scroll', () => {
+      backTop.classList.toggle('visible', window.scrollY > 400);
+    });
+    backTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
